@@ -6,7 +6,7 @@ Passos
 
 1. Acesse o Firewall do seu servidor e libere [uma destas portas](https://developers.cloudflare.com/fundamentals/get-started/reference/network-ports/) HTTPS para utilizar no Painel: 443, 2053, 2083, 2087, 2096 ou 8443. Certifique-se que esta porta também esteja liberada no menu SECURITY do AAPanel
 2. Acesse seu Panel no AAPanel e no menu SETTINGS, desative o SSL
-3. Acesse o Cloudflare e aponte seu domínio para o IP do servidor com um registro A. Se você vai usar um subdomínio para acessar o servidor, então aponte ele também para o IP utilizando um registro A.
+3. Acesse o Cloudflare e aponte seu domínio para o IP do servidor com um registro A. Se você vai usar um subdomínio para acessar o servidor, então aponte ele também para o IP utilizando um registro A, acesse o menu SSL/TLS e na opção NOMES DE HOSTS PERSONALIZADOS cadastre os subdomínios desejados, lembrando de deixá-los configurados de maneira que apareça ATIVO na tela. 
 4. Ainda no Cloudflare, desative (por enquanto) o proxy, acessando o domínio, na aba VISÃO GERAL e clique em PAUSAR CLOUDFLARE NO SITE
 5. No Cloudflare, acesse o menu SSL/TLS e clique na opção CERTIFICADOS DO CLIENTE
 6. Clique em CRIAR CERTIFICADO e clique em CRIAR. Copie os códigos CERTIFICADO e CHAVE PRIVADA e deixe salvo em um bloco de notas.
