@@ -19,4 +19,6 @@ Se você tiver algum problema na configuração e não conseguir mais acessar se
 
 Sugiro que ao final da configuração, acesse o Cloudflare na guia VISÃO GERAL e clique em LIMPAR CACHE e depois em LIMPAR TUDO. 
 
+Por questões de segurança, exclua do Firewall do servidor e do AAPanel as portas antigas que não serão mais utilizadas. 
+
 Pronto! Com isso, seu servidor irá funcionar com total segurança. 
