@@ -9,7 +9,7 @@ Passos
 3. Ainda no Cloudflare, desative (por enquanto) o proxy, acessando o domínio, na aba VISÃO GERAL e clique em PAUSAR CLOUDFLARE NO SITE
 4. No Cloudflare, acesse o menu SSL/TLS e clique na opção CERTIFICADOS DO CLIENTE
 5. Clique em CRIAR CERTIFICADO e clique em CRIAR. Copie os códigos CERTIFICADO e CHAVE PRIVADA e deixe salvo em um bloco de notas.
-6, Agora acesse seu Painel AAPanel e na aba SETTINGS altere a PANEL PORT (coloque a porta liberada no firewall), coloque o domínio ou subdomínio desejado em DOMAIN (sem http ou https) e clique em SAVE. Você deverá logar agora utilizando o domínio, burle os avisos de segurança do navegador.
+6. Agora acesse seu Painel AAPanel e na aba SETTINGS altere a PANEL PORT (coloque a porta liberada no firewall), coloque o domínio ou subdomínio desejado em DOMAIN (sem http ou https) e clique em SAVE. Você deverá logar agora utilizando o domínio, burle os avisos de segurança do navegador.
 7. Acesso o Panel e entre em SETTINGS novamente. Habilite o SSL (se já estava habilitado, desabilite e habilite) e escolha a opção I HAVE A CERTIFIED. Cole aí os códigos copiados do Cloudflare na etapa 5.
 8. Acesse o Cloudflare e habilite o proxy desativado na etapa 3.
 
