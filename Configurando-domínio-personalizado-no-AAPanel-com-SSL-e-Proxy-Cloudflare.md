@@ -14,8 +14,6 @@ Passos
 8. Acesse o Cloudflare e habilite o proxy desativado na etapa 3.
 
 Se você tiver algum problema na configuração e não conseguir mais acessar seu Painel, basta executar estes comandos no terminal do servidor:
-`rm -f /www/server/panel/data/ssl.pl && /etc/init.d/bt restart`
-`bt`
-Escolha a opção 13
+`rm -f /www/server/panel/data/ssl.pl && /etc/init.d/bt restart` e em seguida este comando `bt`, escolha a opção 13
 
 Pronto! Com isso, seu servidor irá funcionar com total segurança. 
