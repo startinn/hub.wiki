@@ -17,4 +17,6 @@ Passos
 Se você tiver algum problema na configuração e não conseguir mais acessar seu Painel, basta executar estes comandos no terminal do servidor:
 `rm -f /www/server/panel/data/ssl.pl && /etc/init.d/bt restart` e em seguida este comando `bt`, escolha a opção 13
 
+Sugiro que ao final da configuração, acesse o Cloudflare na guia VISÃO GERAL e clique em LIMPAR CACHE e depois em LIMPAR TUDO. 
+
 Pronto! Com isso, seu servidor irá funcionar com total segurança. 
