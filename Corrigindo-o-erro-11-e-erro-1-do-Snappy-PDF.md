@@ -6,7 +6,11 @@ The exit status code '1' says something went wrong - https://github.com/barryvdh
 
 A solução que adotei foi a seguinte:
 
-1 - No terminal do seu servidor CentOS, instale o plugin
+0 - No terminal do seu servidor CentOS, instale os arquivos:
+
+yum -y install xorg-x11-fonts-75dpi \ xorg-x11-fonts-Type1 && rpm -Uvh https://github.com/wkhtmltopdf/packaging/releases/download/0.12.6-1/wkhtmltox-0.12.6-1.centos7.x86_64.rpm
+
+1 - Instale o plugin
 
 `sudo apt-get install wkhtmltopdf`
 
